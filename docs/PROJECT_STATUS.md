@@ -71,11 +71,11 @@ Company logo: authorised (Prompt §8). Stock: Pexels licence. Brand logos: ident
 
 ## Testing status
 
-`npm run validate` – see the latest run in the handover (lint, typecheck, unit, build, check, secrets, Playwright desktop/mobile/production-preview, customer tests incl. word-break checks at 320–1366 px).
+7.12.2026: `npm run validate` passed – lint, typecheck, 148 unit tests (1 skipped), build (9 routes + 404), check-dist 0 errors / 0 warnings, check-secrets clean, Playwright 160 passed (desktop, mobile, production-preview; incl. customer tests: hero frame at 7 viewports, word breaks at 320–1366 px, selector height/hover, demo form, open status, map). `verify:deploy` OK. GitHub Actions CI + Deploy green. Live smoke test: all routes 200, unknown URL 404, noindex, no console errors, form preselection works. Customer report PDF: 6 pages, automatic checks passed, every page inspected.
 
 ## Deployment status
 
-See the table at the top; GitHub Actions deploy (Pages source: GitHub Actions, `DEPLOY_ENABLED=true`).
+Deployed 7.12.2026 via GitHub Actions (Pages source: GitHub Actions, `DEPLOY_ENABLED=true`). The old site's third-party stock images were purged from the repository history (force-push right after creation).
 
 ## Next recommended action
 
