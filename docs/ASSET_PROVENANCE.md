@@ -14,7 +14,7 @@ stock originals only in the git-ignored `source-assets/stock/`.
 | `public/brand/mark.svg`, `mark-car.svg`, `mark-swoosh.svg` | same trace, car + swoosh only | – | The logo's symbol, also split into two layers | Hero signature moment, Yritys, 404, favicon | Authorised |
 | `public/favicon.svg`, `public/og.jpg` | `npm run brand:assets` from the traced logo / mark | – | Favicon (car mark on white), share image (logo + one line) | Favicon, Open Graph | Authorised |
 
-Not used from the old website (not the company's own photos): `asyrafunk-rktw-2ehrbs1gefy-unsplash-c.jpg` (Unsplash stock, engine bay), `repair-man-fixing-car-in-repair-station-2022-05-17-05-58-23-utc-c.jpg` (Envato Elements stock – licence belongs to the old site's maker), `3d-rendering-brandless-generic-red-car-white-studio-environment-c1.png` (stock 3D render). Copies are in `source-assets/original/website/` for reference only.
+Not used from the old website (not the company's own photos): `asyrafunk-rktw-2ehrbs1gefy-unsplash-c.jpg` (Unsplash stock, engine bay), `repair-man-fixing-car-in-repair-station-2022-05-17-05-58-23-utc-c.jpg` (Envato Elements stock – licence belongs to the old site's maker), `3d-rendering-brandless-generic-red-car-white-studio-environment-c1.png` (stock 3D render). Reference copies are kept only in the git-ignored `source-assets/stock/old-site/` (not published).
 
 ## Third-party brand logos (identification only – Prompt §8 "Other brands' logos")
 
