@@ -1,19 +1,15 @@
 /**
- * Photos to prepare (npm run photos:prepare): copies the chosen raw photos from the git-ignored
- * source-assets/facebook-raw/ (or any folder) to source-assets/original/ with descriptive names,
- * blurring licence plates and other personal data first (Prompt.md §2 and §8).
+ * Photos to prepare (npm run photos:prepare): blur licence plates before a photo is used
+ * (Prompt.md §2 and §8). Regions are [x0, y0, x1, y1] in source pixels (npm run photos:grid).
  *
- * Find the regions with `npm run photos:grid -- <raw photo> …`: it writes previews with a pixel grid.
- * Each region is [x0, y0, x1, y1] in the source photo's pixels; give the whole plate some margin.
- *
- * Example:
- *   photos: [
- *     { from: 'yritys-fb-012.jpg', to: 'facebook/pakettiauto-halli.jpg', blur: [[920, 1370, 1220, 1515]] },
- *     { from: 'yritys-fb-031.jpg', to: 'facebook/sisatila.jpg' },
- *   ]
+ * The company has no own photos besides its logo; the illustrative Pexels photos live in the
+ * git-ignored source-assets/stock/ and their blurred copies stay there too (docs/ASSET_PROVENANCE.md).
  */
 export default {
-  from: 'source-assets/facebook-raw',
-  to: 'source-assets/original',
-  photos: [],
+  from: 'source-assets/stock',
+  to: 'source-assets/stock',
+  photos: [
+    { from: 'stock-golf-punainen.jpg', to: 'prepared-golf-punainen.jpg', blur: [[2210, 740, 2350, 825]] },
+    { from: 'stock-golf-mk2.jpg', to: 'prepared-golf-mk2.jpg', blur: [[845, 1262, 1050, 1342]] },
+  ],
 }

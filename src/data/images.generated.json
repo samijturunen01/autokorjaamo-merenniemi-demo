@@ -1,1 +1,114 @@
-{}
+{
+  "stock-moottori": {
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "stock-golf": {
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "stock-moottoripyora": {
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "stock-monkija": {
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "stock-renkaat": {
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "stock-mopo": {
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "stock-moottorikelkka": {
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "stock-alusta": {
+    "width": 1280,
+    "height": 853,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "stock-golf-mk2": {
+    "width": 1600,
+    "height": 867,
+    "widths": [
+      480,
+      720,
+      960,
+      1280,
+      1600
+    ],
+    "fallback": 960
+  },
+  "stock-korjaamo": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      720,
+      960,
+      1280,
+      1600
+    ],
+    "fallback": 960
+  }
+}

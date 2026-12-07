@@ -114,31 +114,31 @@ export const site = {
   locales: ['fi'],
   deployment: {
     repository: 'autokorjaamo-merenniemi-demo',
-    githubOwner: '',
+    githubOwner: 'samijturunen01',
     productionUrl: '',
   },
   business: {
-    legalName: '',
-    businessId: '',
-    phone: '',
+    legalName: 'Merenniemi Oy',
+    businessId: '2425262-4',
+    phone: '040 552 8058',
     email: '',
-    address: { street: '', postalCode: '', city: '', country: 'FI' },
-    areaServed: [],
-    sameAs: [],
-    schemaType: 'LocalBusiness',
+    address: { street: 'Junnunkuja 9', postalCode: '80260', city: 'Joensuu', country: 'FI' },
+    areaServed: ['Joensuu'],
+    sameAs: ['https://www.facebook.com/autokorjaamo.merenniemi.9/'],
+    schemaType: 'AutoRepair',
   },
   seo: {
-    titleTemplate: '%s | Autokorjaamo Merenniemi',
-    ogImage: '',
-    ogImageAlt: '',
+    titleTemplate: '%s | Autokorjaamo Merenniemi, Joensuu',
+    ogImage: 'og.jpg',
+    ogImageAlt: 'Autokorjaamo Merenniemi – palveleva autokorjaamo Joensuussa, Junnunkuja 9',
   },
   forms: {
     captchaAction: 'contact',
   },
   privacy: {
-    updated: '2026-12-03',
+    updated: '2026-12-07',
     retention: {},
-    embeds: [],
+    embeds: ['google-maps'],
   },
   integrations: {
     analytics: { selected: false, provider: 'ga4' },
@@ -146,6 +146,6 @@ export const site = {
     payments: { selected: false, provider: '' },
   },
   performance: {
-    preloadFonts: [],
+    preloadFonts: ['saira-latin-standard-italic', 'barlow-latin-400-normal'],
   },
 } satisfies SiteConfig as SiteConfig
