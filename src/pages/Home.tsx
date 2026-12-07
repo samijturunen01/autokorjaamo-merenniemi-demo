@@ -87,9 +87,7 @@ export function Home() {
           <ol className="mt-12 grid gap-px overflow-hidden rounded-[0.25rem] border border-line bg-line md:grid-cols-3">
             {steps.map((s) => (
               <li key={s.n} className="relative bg-white p-7 sm:p-9">
-                <span className="font-display text-[3.2rem] leading-none font-extrabold text-mist italic" aria-hidden="true">
-                  {s.n}
-                </span>
+                <span className="block font-display text-[3.2rem] leading-none font-extrabold text-mist italic before:content-[attr(data-n)]" data-n={s.n} aria-hidden="true" />
                 <h3 className="mt-3 text-[1.6rem] text-ink">{s.title}</h3>
                 <p className="mt-3 text-steel">{s.text}</p>
               </li>

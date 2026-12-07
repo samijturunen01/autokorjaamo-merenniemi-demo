@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import { CtaBand } from '../components/CtaBand'
 import { Faq } from '../components/Faq'
 import { PageHead } from '../components/PageHead'
+import { SectionLink } from '../core/routing/links'
 import { AskLink, Arrow, SectionHead, StockPhoto } from '../components/ui'
 import { generalFaq, services } from '../data/services'
 
@@ -10,6 +11,17 @@ export function Services() {
     <>
       <PageHead crumbs={[{ to: '/palvelut', label: 'Palvelut' }]} eyebrow="Palvelut" title="Autot, moottoripyörät, mopot, kelkat ja mönkijät">
         <p>Henkilöautojen huollot ja korjaukset kaikille merkeille, erityisen pitkä kokemus VW-konsernin merkeistä – ja autojen lisäksi muutkin moottoriajoneuvot. Myös rengastyöt hoituvat meillä.</p>
+        <nav aria-label="Palvelut tällä sivulla" className="mt-8">
+          <ul className="flex flex-wrap gap-2.5">
+            {services.map((s) => (
+              <li key={s.id}>
+                <SectionLink to={`/palvelut#${s.id}`} className="inline-flex min-h-11 items-center rounded-[0.25rem] border-2 border-line bg-white px-4 font-semibold text-ink transition-colors hover:border-ink">
+                  {s.name}
+                </SectionLink>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </PageHead>
 
       <div className="divide-y divide-line">

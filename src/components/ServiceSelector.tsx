@@ -86,7 +86,7 @@ export function ServiceSelector() {
                 isSel ? 'border-ink bg-ink text-white lg:bg-transparent lg:text-ink' : isPrev ? 'border-silver bg-mist text-ink lg:bg-transparent' : 'border-line bg-white text-steel hover:text-ink lg:bg-transparent'
               }`}
             >
-              <span aria-hidden="true" className={`hidden font-display text-[0.95rem] font-bold italic tabular-nums lg:block ${isSel ? 'text-red-ink' : 'text-silver'}`}>
+              <span aria-hidden="true" className={`hidden font-display text-[0.95rem] font-bold italic tabular-nums lg:block ${isSel ? 'text-red-ink' : 'text-steel'}`}>
                 {String(i + 1).padStart(2, '0')}
               </span>
               <span className="font-display text-[1.15rem] leading-tight font-extrabold italic [font-stretch:110%] sm:text-[1.25rem] lg:text-[1.6rem]">{s.tab}</span>

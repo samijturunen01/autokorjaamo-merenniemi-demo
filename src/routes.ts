@@ -41,7 +41,7 @@ export const routes = defineRoutes(
       path: '/',
       title: 'Palveleva autokorjaamo Joensuussa',
       description:
-        'Autokorjaamo Merenniemi, Junnunkuja 9, Joensuu: henkilöautojen huollot ja korjaukset kaikille merkeille, VW-konsernin erikoisosaaminen, moottoripyörät, mopot, kelkat ja mönkijät.',
+        'Autokorjaamo Merenniemi, Joensuu: autojen huollot ja korjaukset kaikille merkeille, VW-konsernin osaaminen, moottoripyörät, mopot, kelkat ja mönkijät.',
       nav: { label: 'Etusivu', order: 0 },
     },
     {
@@ -59,7 +59,7 @@ export const routes = defineRoutes(
       path: '/yritys',
       title: 'Yritys – yli 20 vuotta autojen sielunelämässä',
       description:
-        'Autokorjaamo Merenniemi on joensuulainen korjaamo, jonka ammattitaitoa on kartutettu yli 20 vuotta pienemmissä korjaamoissa ja merkkihuollossa. Palvelu on henkilökohtaista.',
+        'Autokorjaamo Merenniemi on joensuulainen korjaamo: yli 20 vuoden ammattitaito pienemmistä korjaamoista ja merkkihuollosta, henkilökohtainen palvelu.',
       nav: { label: 'Yritys', order: 20 },
     },
     {
